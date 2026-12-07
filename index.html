@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harit Trading</title>
+<meta name="description" content="Harit Trading — general suppliers of safety hand gloves, construction materials and office & industrial supplies for construction companies in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- All content comes from config.js. Edit that file, not this one. -->
+<script src="config.js"></script>
+<style>
+/* VOICE: plain, confident, trade-counter. IDEA: a site safety board — hazard stripe, stencil numerals, yellow on charcoal.
+   PICTURE: a big stitched leather gauntlet glove. COLOUR: charcoal, safety yellow, white. TYPE: Barlow Condensed + Barlow.
+   LAYOUT: full-width bands; hero, catalogue (filters + grid), about, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121416);--card:light-dark(#fff,#1c1f22);--ink:light-dark(#17191c,#eceae4);--mute:light-dark(#5c6066,#a3a7ad);--line:light-dark(#e2ded4,#2c3035);--y:#f5b700;--char:#1b1e22;--wa:#1f9e55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+button,input,select{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:6px;border:2px solid transparent;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn.y{background:var(--y);color:#17191c}.btn.wa{background:var(--wa);color:#fff}.btn.o{border-color:currentColor;background:none;color:inherit}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--char);color:#fff;border-bottom:4px solid var(--y)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em}
+.logo i{width:34px;height:34px;border-radius:6px;background:var(--y);display:grid;place-items:center;color:#17191c;font-style:normal;font-size:20px}
+.logo img{width:52px;height:52px;border-radius:50%;object-fit:contain;margin-block:-4px;box-shadow:0 0 0 2px var(--y)}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}.nav a{padding:10px 12px;text-decoration:none;color:#d8d8d8;font-weight:500}.nav a:hover{color:var(--y)}
+.enq-btn{position:relative}.enq-btn b{position:absolute;top:-6px;right:-6px;background:#fff;color:#17191c;border-radius:99px;font-size:12px;min-width:20px;height:20px;display:grid;place-items:center}
+@media(max-width:760px){.nav{display:none}.enq-btn{margin-left:auto}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home" id="logo"><i>H</i><span id="logoText">HARIT TRADING</span></a>
+  <nav class="nav"><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button class="btn y enq-btn" id="openEnq" type="button">Enquiry list <b id="enqCount">0</b></button>
+</div></header>
+
+<style>
+.hero{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{color:var(--y);font-weight:600;font-size:15px;margin-bottom:14px}
+.hero h1{font-size:clamp(36px,5.2vw,60px);font-weight:800}
+.hero p{color:#c9ccd1;font-size:17px;max-width:58ch;margin:18px 0 22px}
+.pts{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:0 0 26px;color:#e9e9e9}
+.pts li::before{content:"✓";color:var(--y);font-weight:700;margin-right:6px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.art{position:relative;aspect-ratio:1/1;max-height:440px;width:100%}
+.art svg{width:100%;height:100%}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,var(--char) 18px 36px)}
+.gst{display:inline-block;margin-top:22px;font-size:14px;color:#a9adb3;border:1px solid #3a3e44;padding:6px 10px;border-radius:4px}
+.gst b{color:#fff;font-weight:600;letter-spacing:.04em}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.art{max-height:260px;order:-1}}
+</style>
+<section class="hero band" id="home"><div class="wrap">
+  <div>
+    <div class="tag" id="tagline"></div>
+    <h1 id="heroTitle"></h1>
+    <p id="heroText"></p>
+    <ul class="pts" id="heroPts"></ul>
+    <div class="cta">
+      <a class="btn y" href="#products">View products</a>
+      <a class="btn wa" id="heroWa" target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="btn o" id="heroCall"></a>
+    </div>
+    <div class="gst">GSTIN <b id="heroGst"></b></div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 400">
+      <defs>
+        <symbol id="glove" viewBox="0 0 100 140">
+          <rect x="21" y="92" width="58" height="46" rx="5" fill="var(--g)" />
+          <rect x="21" y="92" width="58" height="46" rx="5" fill="#000" opacity=".12"/>
+          <rect x="22" y="48" width="54" height="56" rx="12" fill="var(--g)"/>
+          <rect x="23" y="16" width="12" height="44" rx="6" fill="var(--g)"/>
+          <rect x="36" y="6" width="12" height="52" rx="6" fill="var(--g)"/>
+          <rect x="49" y="9" width="12" height="50" rx="6" fill="var(--g)"/>
+          <rect x="62" y="20" width="11" height="40" rx="5.5" fill="var(--g)"/>
+          <rect x="70" y="58" width="13" height="36" rx="6.5" fill="var(--g)" transform="rotate(-38 76 76)"/>
+          <path d="M24 98H76M27 108V132M73 108V132M35 52V96M48 50V96M61 52V96" stroke="#000" stroke-opacity=".28" stroke-width="1.4" stroke-dasharray="3 2.5" fill="none"/>
+          <rect x="22" y="48" width="54" height="56" rx="12" fill="url(#shine)"/>
+        </symbol>
+        <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+        <radialGradient id="spot" cx=".55" cy=".45" r=".6"><stop offset="0" stop-color="#f5b700" stop-opacity=".35"/><stop offset="1" stop-color="#f5b700" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="210" cy="190" r="190" fill="url(#spot)"/>
+      <ellipse cx="205" cy="372" rx="130" ry="14" fill="#000" opacity=".35"/>
+      <use href="#glove" x="64" y="60" width="160" height="224" style="--g:#e9e4d8" transform="rotate(-14 144 172)" opacity=".9"/>
+      <use href="#glove" x="150" y="30" width="230" height="322" style="--g:#b5652b" transform="rotate(8 265 191)"/>
+      <g transform="translate(40 300)"><rect width="120" height="46" rx="6" fill="#f5b700"/><text x="60" y="30" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="22" fill="#17191c">EN388 · CE</text></g>
+    </svg>
+  </div>
+</div></section>
+<div class="stripe"></div>
+
+<style>
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;margin-bottom:22px}
+.head h2{font-size:clamp(32px,4vw,46px);font-weight:800}
+.head p{margin:6px 0 0;color:var(--mute)}
+.search{position:relative;flex:1 1 260px;max-width:360px}
+.search input{width:100%;min-height:46px;padding:0 14px 0 40px;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font-size:16px}
+.search svg{position:absolute;left:12px;top:13px;width:20px;height:20px;stroke:var(--mute)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;margin-bottom:12px;scrollbar-width:thin}
+.chip{flex:none;min-height:42px;padding:0 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:600}
+.chip[aria-pressed=true]{background:var(--char);border-color:var(--char);color:var(--y)}
+:root[data-theme=dark] .chip[aria-pressed=true]{background:var(--y);color:#17191c;border-color:var(--y)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{background:var(--y);color:#17191c;border-color:var(--y)}}
+.chip small{opacity:.65;margin-left:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,#2a2e33,#17191c);display:grid;place-items:center;position:relative;cursor:pointer;border:0;padding:0;width:100%}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph svg{position:absolute;top:11%;left:0;width:100%;height:78%}
+.badge{position:absolute;top:10px;left:10px;background:var(--y);color:#17191c;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px}
+.size{position:absolute;right:10px;bottom:10px;font:800 24px/1 "Barlow Condensed",sans-serif;color:var(--y);background:rgba(23,25,28,.88);padding:5px 9px;border-radius:5px}
+.ph:has(img){background:#e6e6e6}
+.body{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cat{font-size:13px;color:var(--mute);font-weight:600}
+.card h3{font-size:21px;font-weight:700}
+.certs{display:flex;flex-wrap:wrap;gap:6px}.cert{font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;border:1.5px solid var(--y);color:inherit}
+.feat{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.acts{display:flex;gap:8px;margin-top:auto;padding-top:6px}.acts .btn{flex:1;justify-content:center;padding:0 10px;font-size:15px}
+.added{background:var(--char)!important;color:var(--y)!important}
+.empty{grid-column:1/-1;text-align:center;padding:48px 16px;color:var(--mute);border:2px dashed var(--line);border-radius:10px}
+</style>
+<section class="band" id="products"><div class="wrap">
+  <div class="head">
+    <div><h2>Products</h2><p id="prodCount"></p></div>
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Search gloves, size, certificate…" aria-label="Search products"></label>
+  </div>
+  <div class="chips" id="chips" role="toolbar" aria-label="Filter by category"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.about{background:var(--card);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px)}
+.about h2{font-size:clamp(32px,4vw,46px);font-weight:800;margin-bottom:14px}
+.about p{color:var(--mute);max-width:62ch;margin:0}
+.why{display:grid;gap:14px}
+.why div{display:grid;grid-template-columns:52px 1fr;gap:4px 16px;padding:16px;border-radius:10px;background:var(--bg)}
+.why b{grid-row:span 2;font:800 40px/1 "Barlow Condensed",sans-serif;color:var(--y);-webkit-text-stroke:1px #17191c22}
+.why h3{font-size:22px}.why span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="about"><div class="wrap">
+  <div><h2 id="aboutTitle"></h2><p id="aboutText"></p></div>
+  <div class="why" id="why"></div>
+</div></section>
+
+<style>
+.contact{background:var(--char);color:#fff}
+.contact h2{font-size:clamp(32px,4vw,46px);font-weight:800;margin-bottom:8px}
+.contact .lead{color:#c9ccd1;margin:0 0 26px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.cbox{border:1px solid #363a40;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.cbox span{font-size:14px;color:#a9adb3}.cbox a,.cbox strong{font-size:19px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.cbox a:hover{color:var(--y)}
+</style>
+<section class="contact band" id="contact"><div class="wrap">
+  <h2>Get a quote</h2>
+  <p class="lead">Send us the products and quantities you need — we reply with prices, delivery time and certificates.</p>
+  <div class="cgrid" id="cgrid"></div>
+</div></section>
+
+<style>
+footer{background:#111315;color:#9a9ea4;font-size:14px;padding:22px max(5vw,16px) 90px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(min-width:761px){footer{padding-bottom:22px}}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:25;display:none;gap:8px;padding:10px 12px;background:var(--char);border-top:3px solid var(--y)}
+.mbar .btn{flex:1;justify-content:center}
+@media(max-width:760px){.mbar{display:flex}}
+</style>
+<footer><div class="wrap"><span id="foot1"></span><span id="foot2"></span></div></footer>
+<div class="mbar"><a class="btn y" id="mCall">Call</a><a class="btn wa" id="mWa" target="_blank" rel="noopener">WhatsApp</a></div>
+
+<style>
+.dlg{border:0;padding:0;border-radius:12px;width:min(640px,94vw);max-height:90vh;background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.dlg::backdrop{background:rgba(10,12,14,.65)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.dh h3{font-size:24px}.x{width:44px;height:44px;border-radius:6px;border:1px solid var(--line);background:none;color:inherit;font-size:22px}
+.db{padding:18px;display:grid;gap:14px}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.spec dt{color:var(--mute)}.spec dd{margin:0;font-weight:600}
+.note{background:color-mix(in srgb,var(--y) 18%,transparent);border-left:4px solid var(--y);padding:10px 12px;border-radius:4px;font-weight:500}
+.erow{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.erow input{width:84px;min-height:44px;padding:0 8px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:16px}
+.erow button{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:none;color:inherit}
+.fld{display:grid;gap:6px}.fld input,.fld textarea{width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:16px}
+.dacts{display:flex;flex-wrap:wrap;gap:8px}.dacts .btn{flex:1 1 150px;justify-content:center}
+.hint{font-size:13px;color:var(--mute);margin:0}
+</style>
+<dialog class="dlg" id="pd"><div class="dh"><h3 id="pdT"></h3><button class="x" data-close aria-label="Close">×</button></div><div class="db" id="pdB"></div></dialog>
+<dialog class="dlg" id="ed"><div class="dh"><h3>Enquiry list</h3><button class="x" data-close aria-label="Close">×</button></div><div class="db" id="edB"></div></dialog>
+
+<script>
+{
+const S = window.SITE || {}, C = S.company || {}, H = S.hero || {}, A = S.about || {};
+const cats = S.categories || [], prods = (S.products || []).map((p, i) => ({...p, _i: i}));
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const catOf = id => cats.find(c => c.id === id) || {name: id || 'Other', color: '#8a8f96'};
+const tel = 'tel:+' + (C.countryCode || '91') + (C.phone || '');
+const waNum = (C.countryCode || '91') + (C.whatsapp || '');
+const waLink = t => 'https://wa.me/' + waNum + (t ? '?text=' + encodeURIComponent(t) : '');
+const mail = (s, b) => 'mailto:' + (C.email || '') + '?subject=' + encodeURIComponent(s) + '&body=' + encodeURIComponent(b);
+
+/* --- company text --- */
+document.title = (C.name || 'Harit Trading');
+$('logoText').textContent = C.name || '';
+if (C.logo) {
+  $('logo').querySelector('i').outerHTML = '<img src="' + esc(C.logo) + '" alt="" width="52" height="52">';
+  const fav = document.createElement('link'); fav.rel = 'icon'; fav.href = C.logo; document.head.appendChild(fav);
+}
+$('tagline').textContent = C.tagline || '';
+$('heroTitle').textContent = H.title || '';
+$('heroText').textContent = H.text || '';
+$('heroPts').innerHTML = (H.points || []).map(p => '<li>' + esc(p) + '</li>').join('');
+$('heroGst').textContent = C.gst || '';
+$('heroCall').href = tel; $('heroCall').textContent = 'Call ' + (C.phone || '');
+$('mCall').href = tel;
+if (C.whatsapp) { $('heroWa').href = waLink('Hello ' + C.name + ', I would like a quotation.'); $('mWa').href = $('heroWa').href; }
+else { $('heroWa').remove(); $('mWa').remove(); }
+$('aboutTitle').textContent = A.title || 'About us';
+$('aboutText').textContent = A.text || '';
+$('why').innerHTML = (A.reasons || []).map((r, i) => '<div><b>' + (i + 1) + '</b><h3>' + esc(r.title) + '</h3><span>' + esc(r.text) + '</span></div>').join('');
+const boxes = [
+  ['Phone', C.phone, tel], ['WhatsApp', C.whatsapp, C.whatsapp ? waLink('') : ''],
+  ['Email', C.email, 'mailto:' + (C.email || '')], ['GSTIN', C.gst], ['Address', C.address], ['Business hours', C.hours]
+].filter(b => b[1]);
+$('cgrid').innerHTML = boxes.map(b => '<div class="cbox"><span>' + b[0] + '</span>' + (b[2] ? '<a href="' + esc(b[2]) + '"' + (b[0]==='WhatsApp' ? ' target="_blank" rel="noopener"' : '') + '>' + esc(b[1]) + '</a>' : '<strong>' + esc(b[1]) + '</strong>') + '</div>').join('');
+$('foot1').textContent = '© ' + new Date().getFullYear() + ' ' + (C.name || '') + ' · GSTIN ' + (C.gst || '');
+$('foot2').textContent = S.footer || '';
+
+/* --- product rendering --- */
+const icon = p => {
+  const col = catOf(p.category).color || '#b5652b';
+  return '<svg viewBox="0 0 100 140" aria-hidden="true"><use href="#glove" style="--g:' + esc(col) + '"/></svg>';
+};
+const pic = p => p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy">' : icon(p);
+let enq = [];
+try { enq = JSON.parse(localStorage.getItem('ht-enq') || '[]').filter(e => prods[e.i]); } catch (e) {}
+const save = () => { try { localStorage.setItem('ht-enq', JSON.stringify(enq)); } catch (e) {} $('enqCount').textContent = enq.length; };
+const inEnq = i => enq.some(e => e.i === i);
+
+let cur = 'all', q = '';
+const used = cats.filter(c => prods.some(p => p.category === c.id));
+const chips = [{id: 'all', name: 'All products'}].concat(used);
+const drawChips = () => {
+  $('chips').innerHTML = chips.map(c => {
+    const n = c.id === 'all' ? prods.length : prods.filter(p => p.category === c.id).length;
+    return '<button class="chip" data-c="' + esc(c.id) + '" aria-pressed="' + (c.id === cur) + '">' + esc(c.name) + '<small>' + n + '</small></button>';
+  }).join('');
+};
+const match = p => {
+  if (cur !== 'all' && p.category !== cur) return false;
+  if (!q) return true;
+  const hay = [p.name, p.description, p.material, p.size, catOf(p.category).name, ...(p.features || []), ...(p.certs || [])].join(' ').toLowerCase();
+  return q.split(/\s+/).every(w => hay.includes(w));
+};
+const drawGrid = () => {
+  const list = prods.filter(match);
+  $('prodCount').textContent = list.length + ' of ' + prods.length + ' products · bulk orders welcome';
+  $('grid').innerHTML = list.length ? list.map(p => '<article class="card">'
+    + '<button class="ph" data-v="' + p._i + '" aria-label="Details: ' + esc(p.name) + '">' + pic(p)
+    + (p.featured ? '<span class="badge">Popular</span>' : '') + (p.size ? '<span class="size">' + esc(p.size) + '</span>' : '') + '</button>'
+    + '<div class="body"><div class="cat">' + esc(catOf(p.category).name) + '</div><h3>' + esc(p.name) + '</h3>'
+    + ((p.certs || []).length ? '<div class="certs">' + p.certs.map(c => '<span class="cert">' + esc(c) + '</span>').join('') + '</div>' : '')
+    + '<ul class="feat">' + (p.features || []).slice(0, 3).map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>'
+    + '<div class="acts"><button class="btn o" data-v="' + p._i + '">Details</button><button class="btn y' + (inEnq(p._i) ? ' added' : '') + '" data-a="' + p._i + '">' + (inEnq(p._i) ? '✓ Added' : 'Add to enquiry') + '</button></div>'
+    + '</div></article>').join('')
+    : '<div class="empty">No products match. Try another word or <button class="btn o" data-reset>show all</button></div>';
+};
+drawChips(); drawGrid(); save();
+
+$('chips').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; cur = b.dataset.c; drawChips(); drawGrid(); });
+$('q').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); drawGrid(); });
+
+const toggle = i => { if (inEnq(i)) enq = enq.filter(e => e.i !== i); else enq.push({i, qty: ''}); save(); drawGrid(); };
+document.addEventListener('click', e => {
+  const v = e.target.closest('[data-v]'), a = e.target.closest('[data-a]');
+  if (v) openProduct(+v.dataset.v);
+  if (a) { toggle(+a.dataset.a); if (a.closest('#pd')) openProduct(+a.dataset.a); }
+  if (e.target.closest('[data-reset]')) { cur = 'all'; q = ''; $('q').value = ''; drawChips(); drawGrid(); }
+  if (e.target.closest('[data-close]')) e.target.closest('dialog').close();
+});
+document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d) d.close(); }));
+
+function openProduct(i) {
+  const p = prods[i]; if (!p) return;
+  $('pdT').textContent = p.name;
+  const rows = [['Category', catOf(p.category).name], ['Size', p.size], ['Material', p.material], ['Certification', (p.certs || []).join(', ')]].filter(r => r[1]);
+  const ask = 'Hello ' + C.name + ', please share price and availability for: ' + p.name;
+  $('pdB').innerHTML = '<div class="ph" style="cursor:default;border-radius:8px">' + pic(p) + (p.size ? '<span class="size">' + esc(p.size) + '</span>' : '') + '</div>'
+    + (p.description ? '<p style="margin:0">' + esc(p.description) + '</p>' : '')
+    + '<dl class="spec">' + rows.map(r => '<dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd>').join('') + '</dl>'
+    + ((p.features || []).length ? '<ul class="feat">' + p.features.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>' : '')
+    + (p.note ? '<div class="note">' + esc(p.note) + '</div>' : '')
+    + '<div class="dacts"><button class="btn y' + (inEnq(i) ? ' added' : '') + '" data-a="' + i + '">' + (inEnq(i) ? '✓ In enquiry list' : 'Add to enquiry list') + '</button>'
+    + (C.whatsapp ? '<a class="btn wa" target="_blank" rel="noopener" href="' + esc(waLink(ask)) + '">Ask on WhatsApp</a>' : '')
+    + '<a class="btn o" href="' + esc(mail('Enquiry: ' + p.name, ask)) + '">Email</a></div>';
+  if (!$('pd').open) $('pd').showModal();
+}
+
+/* --- enquiry list --- */
+const enqText = () => {
+  const f = id => ($(id) || {}).value || '';
+  const lines = enq.map((e, n) => (n + 1) + '. ' + prods[e.i].name + ' — Qty: ' + (e.qty || '__'));
+  return 'Hello ' + C.name + ',\nPlease send a quotation for:\n' + lines.join('\n')
+    + (f('eCo') ? '\n\nCompany: ' + f('eCo') : '') + (f('eNm') ? '\nName: ' + f('eNm') : '') + (f('eSite') ? '\nDelivery location: ' + f('eSite') : '');
+};
+const drawEnq = () => {
+  $('edB').innerHTML = enq.length
+    ? enq.map(e => '<div class="erow"><span>' + esc(prods[e.i].name) + '</span><input type="number" min="1" inputmode="numeric" placeholder="Qty" aria-label="Quantity" data-q="' + e.i + '" value="' + esc(e.qty) + '"><button data-rm="' + e.i + '" aria-label="Remove">Remove</button></div>').join('')
+      + '<label class="fld">Company name<input id="eCo" autocomplete="organization"></label>'
+      + '<label class="fld">Your name<input id="eNm" autocomplete="name"></label>'
+      + '<label class="fld">Delivery location / site<input id="eSite"></label>'
+      + '<div class="dacts">' + (C.whatsapp ? '<a class="btn wa" id="eWa" target="_blank" rel="noopener">Send on WhatsApp</a>' : '') + '<a class="btn y" id="eMail">Send by email</a><button class="btn o" id="eCopy">Copy list</button></div>'
+      + '<p class="hint">Opens WhatsApp or your email app with the list filled in. Or call ' + esc(C.phone) + ' / write to ' + esc(C.email) + '.</p>'
+    : '<p style="margin:0">Your enquiry list is empty. Press <b>Add to enquiry</b> on any product, add quantities here, and send it to us in one message.</p>';
+  links();
+};
+const links = () => {
+  if ($('eWa')) $('eWa').href = waLink(enqText());
+  if ($('eMail')) $('eMail').href = mail('Quotation request — ' + (($('eCo') || {}).value || 'website enquiry'), enqText());
+};
+$('openEnq').addEventListener('click', () => { drawEnq(); $('ed').showModal(); });
+$('edB').addEventListener('input', e => { const t = e.target; if (t.dataset.q) { const r = enq.find(x => x.i === +t.dataset.q); if (r) r.qty = t.value; save(); } links(); });
+$('edB').addEventListener('click', async e => {
+  const rm = e.target.closest('[data-rm]');
+  if (rm) { enq = enq.filter(x => x.i !== +rm.dataset.rm); save(); drawEnq(); drawGrid(); }
+  if (e.target.id === 'eCopy') { try { await navigator.clipboard.writeText(enqText()); e.target.textContent = 'Copied ✓'; } catch (err) { e.target.textContent = 'Copy not allowed'; } }
+});
+}
+</script>
+</body>
+</html>
